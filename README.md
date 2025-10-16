@@ -30,5 +30,5 @@ Before setting up IntelliProctor, ensure you have the following installed:
 1. **Clone the Repository:**
 
    ```bash
-   git clone https://github.com/Mirza-Muhammed/IntelliProctor.git
-   cd IntelliProctor
+   git clone https://github.com/Noel-02/INTELLIPROCTOR_.git
+   cd INTELLIPROCTOR_
